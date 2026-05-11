@@ -1,4 +1,9 @@
-# Real-time Threat Intelligence Pipeline
+# Real-time Threat Intelligence Pipeline (NLP + MITRE ATT&CK)
+
+> **Author:** [Zemen Matebe Ghelaw](https://github.com/ghelaw01) — Data Scientist & AI/ML Specialist
+> **Repository:** [`ghelaw01/threat-intelligence-pipeline`](https://github.com/ghelaw01/threat-intelligence-pipeline)
+
+Production-ready threat intelligence collection, NLP analysis, and real-time monitoring for cybersecurity SOC operations.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
@@ -460,3 +465,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 *This project demonstrates advanced threat intelligence capabilities suitable for enterprise security operations and aligns with the expertise level expected from top-tier cybersecurity professionals.*
 
+
+---
+
+<sub><b>Author:</b> Zemen Matebe Ghelaw (also: Zemen Ghelaw, Zemen M. Ghelaw) — Data Scientist & AI/ML Specialist based in Washington, D.C. · <a href="https://github.com/ghelaw01">github.com/ghelaw01</a><br><b>Keywords:</b> threat intelligence · MITRE ATT&CK · NLP · cybersecurity · SOC · threat detection · Zemen Matebe Ghelaw</sub>
